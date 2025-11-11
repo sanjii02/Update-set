@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1839552_dolir_0.SimpleAttachmentHelper</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>true</mobile_callable>
+        <name>SimpleAttachmentHelper</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var SimpleAttachmentHelper = Class.create();
+SimpleAttachmentHelper.prototype = {
+    initialize: function() {},
+
+    saveAttachment: function(tableName, recordSysId, fileObj) {
+        try {
+            // fileObj = { name, type, content (base64) }
+            var gsa = new GlideSysAttachment();
+            var decoded = GlideStringUtil.base64DecodeAsBytes(fileObj.content);
+            gsa.write(recordSysId, fileObj.name, fileObj.type, decoded);
+
+            return { status: 'success' };
+        } catch (e) {
+            gs.error('Attachment save failed: ' + e.message);
+            return { status: 'error', message: e.message };
+        }
+    },
+
+    type: 'SimpleAttachmentHelper'
+};
+]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>sanjay</sys_created_by>
+        <sys_created_on>2025-10-29 05:08:22</sys_created_on>
+        <sys_id>946fdbfe83b432106c25a4d0deaad3b0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>SimpleAttachmentHelper</sys_name>
+        <sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope>
+        <sys_update_name>sys_script_include_946fdbfe83b432106c25a4d0deaad3b0</sys_update_name>
+        <sys_updated_by>sanjay</sys_updated_by>
+        <sys_updated_on>2025-10-29 05:08:29</sys_updated_on>
+    </sys_script_include>
+</record_update>

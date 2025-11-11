@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row">
+    <sp_row action="INSERT_OR_UPDATE">
+        <class_name/>
+        <order>1</order>
+        <semantic_tag/>
+        <sp_column/>
+        <sp_container display_value="scoped test - Container 1">2ae3436283f8b2106c25a4d0deaad312</sp_container>
+        <sys_class_name>sp_row</sys_class_name>
+        <sys_created_by>sanjay</sys_created_by>
+        <sys_created_on>2025-10-28 08:28:59</sys_created_on>
+        <sys_id>2ee3436283f8b2106c25a4d0deaad314</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope>
+        <sys_update_name>sp_row_2ee3436283f8b2106c25a4d0deaad314</sys_update_name>
+        <sys_updated_by>sanjay</sys_updated_by>
+        <sys_updated_on>2025-10-28 08:28:59</sys_updated_on>
+    </sp_row>
+</record_update>

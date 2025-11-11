@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container">
+    <sp_container action="DELETE">
+        <background_color/>
+        <background_image/>
+        <background_style>default</background_style>
+        <bootstrap_alt>false</bootstrap_alt>
+        <class_name/>
+        <container_class_name/>
+        <name>scoped test - Container 2</name>
+        <order>2</order>
+        <semantic_tag/>
+        <sp_page display_value="t1">9ee3036283f8b2106c25a4d0deaad32e</sp_page>
+        <subheader>false</subheader>
+        <sys_class_name>sp_container</sys_class_name>
+        <sys_created_by>sanjay</sys_created_by>
+        <sys_created_on>2025-10-28 08:28:59</sys_created_on>
+        <sys_id>d6e3036283f8b2106c25a4d0deaad3e0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>scoped test - Container 2</sys_name>
+        <sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope>
+        <sys_update_name>sp_container_d6e3036283f8b2106c25a4d0deaad3e0</sys_update_name>
+        <sys_updated_by>sanjay</sys_updated_by>
+        <sys_updated_on>2025-10-28 08:31:19</sys_updated_on>
+        <title/>
+        <width>container</width>
+    </sp_container>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Dolir">6b1122628338b2106c25a4d0deaad343</application>
+        <file_path/>
+        <instance_id>d595f0c11b927dd865324089bd4bcb12</instance_id>
+        <instance_name>dev201137</instance_name>
+        <name>sp_container_d6e3036283f8b2106c25a4d0deaad3e0</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container"><sp_container action="INSERT_OR_UPDATE"><background_color/><background_image/><background_style>default</background_style><bootstrap_alt>false</bootstrap_alt><class_name/><container_class_name/><name>scoped test - Container 2</name><order>2</order><semantic_tag/><sp_page display_value="t1">9ee3036283f8b2106c25a4d0deaad32e</sp_page><subheader>false</subheader><sys_class_name>sp_container</sys_class_name><sys_created_by>sanjay</sys_created_by><sys_created_on>2025-10-28 08:28:59</sys_created_on><sys_id>d6e3036283f8b2106c25a4d0deaad3e0</sys_id><sys_mod_count>2</sys_mod_count><sys_name>scoped test - Container 2</sys_name><sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package><sys_policy/><sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope><sys_update_name>sp_container_d6e3036283f8b2106c25a4d0deaad3e0</sys_update_name><sys_updated_by>sanjay</sys_updated_by><sys_updated_on>2025-10-28 08:31:19</sys_updated_on><title/><width>container</width></sp_container></record_update>]]></payload>
+        <payload_hash>213457563</payload_hash>
+        <record_name>scoped test - Container 2</record_name>
+        <reverted_from/>
+        <source>631122628338b2106c25a4d0deaad345</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>sanjay</sys_created_by>
+        <sys_created_on>2025-10-28 08:31:19</sys_created_on>
+        <sys_id>a8748f6283f8b2106c25a4d0deaad325</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a29f16c810000001</sys_recorded_at>
+        <sys_updated_by>sanjay</sys_updated_by>
+        <sys_updated_on>2025-10-28 08:31:19</sys_updated_on>
+        <type>Container</type>
+        <update_guid>20748f6251f8b21088c8ae92c4421925</update_guid>
+        <update_guid_history>20748f6251f8b21088c8ae92c4421925:213457563,9ef34362cef8b210ef4a8ce737e58532:1720824991,5ae3036281f8b2108288c4ebe2e379e2:72328979</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="scoped test - Container 2">21748f6283f8b2106c25a4d0deaad32b</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>sanjay</sys_created_by>
+        <sys_created_on>2025-10-28 08:31:24</sys_created_on>
+        <sys_db_object display_value="" name="sp_container">sp_container</sys_db_object>
+        <sys_id>3d1d8dd929b74d9992712b3fb3d6e7e1</sys_id>
+        <sys_metadata>d6e3036283f8b2106c25a4d0deaad3e0</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>scoped test - Container 2</sys_name>
+        <sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope>
+        <sys_scope_delete display_value="">1a52209b5a7a43c8a0e56db0a172f419</sys_scope_delete>
+        <sys_update_name>sp_container_d6e3036283f8b2106c25a4d0deaad3e0</sys_update_name>
+        <sys_update_version display_value="sp_container_d6e3036283f8b2106c25a4d0deaad3e0">a8748f6283f8b2106c25a4d0deaad325</sys_update_version>
+        <sys_updated_by>sanjay</sys_updated_by>
+        <sys_updated_on>2025-10-28 08:31:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

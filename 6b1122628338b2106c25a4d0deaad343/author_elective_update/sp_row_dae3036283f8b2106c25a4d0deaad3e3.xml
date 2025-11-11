@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row">
+    <sp_row action="DELETE">
+        <class_name/>
+        <order>1</order>
+        <semantic_tag/>
+        <sp_column/>
+        <sp_container display_value="Copy of dummytest (1) - Container 1">d6e3036283f8b2106c25a4d0deaad3e0</sp_container>
+        <sys_class_name>sp_row</sys_class_name>
+        <sys_created_by>sanjay</sys_created_by>
+        <sys_created_on>2025-10-28 08:28:59</sys_created_on>
+        <sys_id>dae3036283f8b2106c25a4d0deaad3e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope>
+        <sys_update_name>sp_row_dae3036283f8b2106c25a4d0deaad3e3</sys_update_name>
+        <sys_updated_by>sanjay</sys_updated_by>
+        <sys_updated_on>2025-10-28 08:28:59</sys_updated_on>
+    </sp_row>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Dolir">6b1122628338b2106c25a4d0deaad343</application>
+        <file_path/>
+        <instance_id>d595f0c11b927dd865324089bd4bcb12</instance_id>
+        <instance_name>dev201137</instance_name>
+        <name>sp_row_dae3036283f8b2106c25a4d0deaad3e3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row"><sp_row action="INSERT_OR_UPDATE"><class_name/><order>1</order><semantic_tag/><sp_column/><sp_container display_value="Copy of dummytest (1) - Container 1">d6e3036283f8b2106c25a4d0deaad3e0</sp_container><sys_class_name>sp_row</sys_class_name><sys_created_by>sanjay</sys_created_by><sys_created_on>2025-10-28 08:28:59</sys_created_on><sys_id>dae3036283f8b2106c25a4d0deaad3e3</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package><sys_policy/><sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope><sys_update_name>sp_row_dae3036283f8b2106c25a4d0deaad3e3</sys_update_name><sys_updated_by>sanjay</sys_updated_by><sys_updated_on>2025-10-28 08:28:59</sys_updated_on></sp_row></record_update>]]></payload>
+        <payload_hash>1989484165</payload_hash>
+        <record_name>1</record_name>
+        <reverted_from/>
+        <source>631122628338b2106c25a4d0deaad345</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>sanjay</sys_created_by>
+        <sys_created_on>2025-10-28 08:28:59</sys_created_on>
+        <sys_id>5ee3036283f8b2106c25a4d0deaad3e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a29ef4bd00000001</sys_recorded_at>
+        <sys_updated_by>sanjay</sys_updated_by>
+        <sys_updated_on>2025-10-28 08:28:59</sys_updated_on>
+        <type>Row</type>
+        <update_guid>d2e30362aef8b210208da6371ece4ae5</update_guid>
+        <update_guid_history>d2e30362aef8b210208da6371ece4ae5:1989484165</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="1">cf644f6283f8b2106c25a4d0deaad3b7</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>sanjay</sys_created_by>
+        <sys_created_on>2025-10-28 08:31:13</sys_created_on>
+        <sys_db_object display_value="" name="sp_row">sp_row</sys_db_object>
+        <sys_id>38e4053cf4a742a099bceade4a1dd790</sys_id>
+        <sys_metadata>dae3036283f8b2106c25a4d0deaad3e3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope>
+        <sys_scope_delete display_value="">1a52209b5a7a43c8a0e56db0a172f419</sys_scope_delete>
+        <sys_update_name>sp_row_dae3036283f8b2106c25a4d0deaad3e3</sys_update_name>
+        <sys_update_version display_value="sp_row_dae3036283f8b2106c25a4d0deaad3e3">5ee3036283f8b2106c25a4d0deaad3e5</sys_update_version>
+        <sys_updated_by>sanjay</sys_updated_by>
+        <sys_updated_on>2025-10-28 08:31:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

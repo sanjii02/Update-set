@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <answer>New case</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>case</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Case" name="Case">98d57c94c3102200e7c7d44d81d3aea9</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-28 05:59:26</sys_created_on>
+        <sys_id>37a1ae628338b2106c25a4d0deaad349</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>case</sys_name>
+        <sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope>
+        <sys_update_name>sys_wizard_answer_37a1ae628338b2106c25a4d0deaad349</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-28 05:59:26</sys_updated_on>
+        <table/>
+        <target_url>x_1839552_dolir_0_case.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function($scope, $http, spUtil) {
+    var c = this;
+    c.data.attachments = [];
+
+    // Convert file(s) to base64
+    c.handleFiles = function(files) {
+        c.data.filesDirect = files;
+        angular.forEach(files, function(file) {
+            var reader = new FileReader();
+            reader.onload = function(e) {
+                var base64 = e.target.result.split(',')[1]; // strip metadata
+                c.data.attachments.push({
+                    name: file.name,
+                    type: file.type,
+                    content: base64
+                });
+                $scope.$apply();
+            };
+            reader.readAsDataURL(file);
+        });
+        console.log(c.data.attachments);
+    };
+
+    // Submit form
+    c.submit = function() {
+
+        alert("inside submit");
+
+        c.data.action = 'createCase';
+        c.data.sd = c.data.short_description;
+        c.data.att = c.data.attachments;
+
+        c.server.update().then(function(response) {
+            if (response.result.status === 'success') {
+                spUtil.addInfoMessage("Complaint created successfully");
+                c.data.short_description = '';
+                c.data.attachments = [];
+                window.location.href = "?id=ticket&is_new_order=true&table=x_1839552_dolir_0_case&sys_id="+response.result.sys_id;
+            } else {
+                spUtil.addErrorMessage("Error: " + response.result.message);
+            }
+        });
+    };
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id/>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>scoped test widget</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  if (input && input.action === 'createCase') {
+    try {
+      // Create record
+
+	  gs.addInfoMessage(input.sd);
+      var gr = new GlideRecord('x_1839552_dolir_0_case');
+      gr.initialize();
+      gr.short_description = input.sd;
+      var sysId = gr.insert();
+
+      // Save attachments if any
+    //   if (input.att && input.att.length > 0) {
+    //     var helper = new SimpleAttachmentHelper();
+    //     input.att.forEach(function(file) {
+    //       helper.saveAttachment('x_1839552_dolir_0_case', sysId, file);
+    //     });
+    //   }
+	
+	new global.GlobalAttachmentHelper().attachmentcall(sysId, '', input.att[0].name, input.att[0].type, input.att[0].content);
+	
+
+      data.result = { status: 'success', sys_id: sysId };
+    } catch (e) {
+      data.result = { status: 'error', message: e.message };
+    }
+  }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>sanjay</sys_created_by>
+        <sys_created_on>2025-10-28 08:23:13</sys_created_on>
+        <sys_id>b592c3ee83b8b2106c25a4d0deaad30d</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_name>scoped test widget</sys_name>
+        <sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope>
+        <sys_update_name>sp_widget_b592c3ee83b8b2106c25a4d0deaad30d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 06:19:46</sys_updated_on>
+        <template><![CDATA[<div class="panel panel-default">
+  <div class="panel-heading">
+    <h3 class="panel-title">Create Case</h3>
+  </div>
+  <div class="panel-body">
+    <form ng-submit="c.submit()">
+      <!-- Short Description -->
+      <div class="form-group">
+        <label for="shortDesc">Short Description</label>
+        <input id="shortDesc" type="text" class="form-control"
+               ng-model="c.data.short_description" required />
+      </div>
+
+      <!-- Attachments -->
+      <div class="form-group">
+        <label for="fileUpload">Attachments</label>
+        <input id="fileUpload" type="file" multiple
+               onchange="angular.element(this).scope().c.handleFiles(this.files)" />
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+  </div>
+</div>
+]]></template>
+    </sp_widget>
+</record_update>

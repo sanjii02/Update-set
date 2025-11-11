@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="INSERT_OR_UPDATE">
+        <operation>execute</operation>
+        <source_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>naveen.u</sys_created_by>
+        <sys_created_on>2025-10-29 07:44:22</sys_created_on>
+        <sys_id>ae43484383b832106c25a4d0deaad3ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GlobalAttachmentHelper</sys_name>
+        <sys_package display_value="Dolir" source="x_1839552_dolir_0">6b1122628338b2106c25a4d0deaad343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dolir">6b1122628338b2106c25a4d0deaad343</sys_scope>
+        <sys_update_name>sys_scope_privilege_ae43484383b832106c25a4d0deaad3ad</sys_update_name>
+        <sys_updated_by>naveen.u</sys_updated_by>
+        <sys_updated_on>2025-10-29 07:44:22</sys_updated_on>
+        <target_name>GlobalAttachmentHelper</target_name>
+        <target_scope display_value="Global">global</target_scope>
+        <target_type>sys_script_include</target_type>
+    </sys_scope_privilege>
+</record_update>
